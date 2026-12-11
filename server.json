@@ -3,7 +3,20 @@
   "name": "com.cardprocessorguide/match",
   "title": "Card Processor Guide",
   "description": "Compare published card processors and file a match profile for review.",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "websiteUrl": "https://cardprocessorguide.com/agents/",
+  "repository": {
+    "url": "https://github.com/brettev/cardprocessorguide-mcp",
+    "source": "github",
+    "id": "1493195853"
+  },
+  "icons": [
+    {
+      "src": "https://cardprocessorguide.com/logo.png",
+      "mimeType": "image/png",
+      "sizes": ["400x400"]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",
