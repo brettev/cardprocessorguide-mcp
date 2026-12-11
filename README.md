@@ -1,5 +1,7 @@
 # Card Processor Guide
 
+[![mcptry](https://mcptry.com/badge/com.cardprocessorguide/match)](https://mcptry.com/servers/com.cardprocessorguide/match)
+
 Public MCP server for comparing published card-processing options and filing a match profile. Operated by Bermtek LLC at [cardprocessorguide.com](https://cardprocessorguide.com).
 
 No API key. No login. The tools are read-only until a business asks the agent to file a profile.
