@@ -1,0 +1,13 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.cardprocessorguide/match",
+  "title": "Card Processor Guide",
+  "description": "Compare published card processors and file a match profile for review.",
+  "version": "0.1.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.cardprocessorguide.com/mcp"
+    }
+  ]
+}
