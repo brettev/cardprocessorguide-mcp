@@ -1,0 +1,32 @@
+{
+  "name": "cardprocessorguide-mcp",
+  "version": "0.2.0",
+  "type": "module",
+  "license": "MIT",
+  "description": "Stdio MCP bridge for Card Processor Guide (https://api.cardprocessorguide.com/mcp) — compare card processors and file a match profile.",
+  "homepage": "https://cardprocessorguide.com/agents/",
+  "author": "Bermtek LLC",
+  "bin": {
+    "cardprocessorguide-mcp": "./bin/cardprocessorguide-mcp.mjs"
+  },
+  "files": [
+    "bin/",
+    "README.md",
+    "SKILL.md"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "card-processing",
+    "merchant-account",
+    "high-risk-merchant",
+    "payments"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/brettev/cardprocessorguide-mcp.git"
+  }
+}
