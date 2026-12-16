@@ -1,16 +1,21 @@
 # cardprocessorguide-mcp
 
+[![brettev/cardprocessorguide-mcp MCP server](https://glama.ai/mcp/servers/brettev/cardprocessorguide-mcp/badges/score.svg)](https://glama.ai/mcp/servers/brettev/cardprocessorguide-mcp)
+
 Zero-dependency stdio-to-HTTP MCP bridge for **Card Processor Guide** ([cardprocessorguide.com/agents/](https://cardprocessorguide.com/agents/)).
 
-Connects stdio-based MCP clients (Claude Desktop, Cursor, Windsurf, Claude Code, Codex, OpenClaw) to the public stateless streamable HTTP MCP endpoint at `https://api.cardprocessorguide.com/mcp` with no API key and no login required.
+Connects stdio-based MCP clients (Claude Desktop, Cursor, Windsurf, Claude Code, Codex, OpenClaw) to the public stateless streamable HTTP MCP `v0.2.0` endpoint at `https://api.cardprocessorguide.com/mcp` with no API key and no login required.
+
+Inspect tools, quality score, and test online on [Glama MCP Directory](https://glama.ai/mcp/servers/brettev/cardprocessorguide-mcp) or with [MCP Inspector](https://glama.ai/mcp/inspector).
 
 ## What It Does
 
-Exposes 4 MCP tools from Card Processor Guide:
+Exposes 5 MCP tools, 2 resources (`cpg://partners/published`, `cpg://schema/match-profile`), and 1 prompt (`qualify-merchant`) from Card Processor Guide:
 1. `list_published_options` — Read published processor profiles and advertised partner rate cards with source URLs and check dates.
-2. `explain_fit` — Evaluate non-sensitive business facts (`country`, `industry`, `volumeBand`, `situation`, `chargebackBand`, `matchList`, etc.) to see which published cards are worth a conversation or a poor fit.
+2. `explain_fit` — Evaluate non-sensitive business facts (`country`, `industry`, `whatTheySell`, `volumeBand`, `situation`, `chargebackBand`, `matchList`, `billingModel`, `fulfillmentModel`, `usResidentSigner`, etc.) to see which published cards are worth a conversation or a poor fit.
 3. `application_schema` — Inspect exact match profile fields, enums, and prohibited sensitive fields.
-4. `submit_match_profile` — File a match profile for human review at Bermtek LLC (only when the business explicitly asks and grants `consentShare: true`).
+4. `submit_match_profile` — File a match profile idempotently (`idempotencyKey`) for human review at Bermtek LLC (only when the business explicitly asks and grants `consentShare: true`).
+5. `check_match_status` — Check review status and next step using `profileId` and `statusToken` (returns zero PII).
 
 > **Disclosure:** Card Processor Guide is operated by Bermtek LLC. Bermtek is not a payment processor and does not hold settlement funds. If a partner approves an account introduced by Bermtek, Bermtek may earn a commission. The partner decides approval, pricing, and reserves.
 
