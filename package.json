@@ -7,7 +7,7 @@
   "homepage": "https://cardprocessorguide.com/agents/",
   "author": "Bermtek LLC",
   "bin": {
-    "cardprocessorguide-mcp": "./bin/cardprocessorguide-mcp.mjs"
+    "cardprocessorguide-mcp": "bin/cardprocessorguide-mcp.mjs"
   },
   "files": [
     "bin/",
@@ -27,6 +27,6 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/brettev/cardprocessorguide-mcp.git"
+    "url": "git+https://github.com/brettev/cardprocessorguide-mcp.git"
   }
 }
